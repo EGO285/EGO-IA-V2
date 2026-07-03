@@ -1,0 +1,20 @@
+{
+  "name": "ego-ai-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp EGO AI - propulsé par l'API Claude, créé par EGO ATLAS",
+  "main": "index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "@hapi/boom": "^10.0.1",
+    "pino": "^9.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "dotenv": "^16.4.5"
+  }
+}

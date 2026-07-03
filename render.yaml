@@ -1,0 +1,28 @@
+services:
+  - type: worker
+    name: ego-ai-whatsapp-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BOT_NAME
+        value: EGO AI
+      - key: CREATOR_NAME
+        value: EGO ATLAS
+      - key: BOT_PHONE_NUMBER
+        value: "22361872227"
+      - key: USE_PAIRING_CODE
+        value: "true"
+      - key: AI_PROVIDER
+        value: openrouter
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        value: anthropic/claude-sonnet-5
+      - key: HISTORY_LIMIT
+        value: "20"
+    disk:
+      name: ego-ai-data
+      mountPath: /opt/render/project/src/auth_info
+      sizeGB: 1
